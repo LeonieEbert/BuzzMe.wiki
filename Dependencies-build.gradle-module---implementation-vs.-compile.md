@@ -1,1 +1,0 @@
-compile ist veraltet, üblicherweise sollte es also einfach durch implementation ersetzt werden
